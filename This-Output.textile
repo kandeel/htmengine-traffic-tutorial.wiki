@@ -1,4 +1,4 @@
-> `ahmed@ahmed-VirtualBox:~$ sudo apt-get install git
+> ahmed@ahmed-VirtualBox:~$ sudo apt-get install git
 Reading package lists... Done
 Building dependency tree       
 Reading state information... Done
@@ -2647,4 +2647,3 @@ Traceback (most recent call last):
   File "/tmp/easy_install-S9vU03/pycapnp-0.5.5/buildutils/build.py", line 26, in build_libcapnp
 RuntimeError: Make failed
 ahmed@ahmed-VirtualBox:~/numenta-apps/htmengine$ 
-`
