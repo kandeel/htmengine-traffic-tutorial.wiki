@@ -25,3 +25,14 @@ Setting up an ubuntu 16.4 VM
 - [ ] install supervisor
 
       sudo apt-get install supervisor
+
+- [ ] clone [GitHub][https://github.com/numenta/numenta-apps]
+ 
+    git clone https://github.com/numenta/numenta-apps
+
+- [ ]  install htmengine
+CHECK do i need export APPLICATION_CONFIG_PATH=~/htmengine-traffic-tutorial/python-engine/conf/ ??
+    cd numenta-apps/nta.utils/
+    python setup.py develop --user
+    cd ../htmengine/
+    python setup.py develop --user
