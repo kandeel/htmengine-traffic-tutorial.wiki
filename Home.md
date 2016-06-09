@@ -38,3 +38,6 @@ CHECK do i need export APPLICATION_CONFIG_PATH=~/htmengine-traffic-tutorial/pyth
     python setup.py develop --user
     cd ../htmengine/
     python setup.py develop --user
+
+All the steps works fine apart from the htmengine install
+it gives [[This Output]]
