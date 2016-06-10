@@ -9,6 +9,7 @@ Setting up an ubuntu 16.4 VM
 - [ ] Install mysql 
 
      sudo apt-get install mysql-server
+
      sudo apt-get install libmysqlclient-dev
 
 - [ ] install rabbitmq
