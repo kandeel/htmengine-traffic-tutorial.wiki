@@ -2,9 +2,12 @@ Welcome to the htmengine-traffic-tutorial wiki!
 
 Setting up an ubuntu 16.4 VM
 - [ ] Install ubunto
+- [ ] Install build essentials
+
+     sudo apt-get install build-essential -y
 - [ ] Install git 
 
-     sudo apt-get install git
+     sudo apt-get install git -y
 
 - [ ] Install mysql 
 
@@ -23,6 +26,9 @@ Setting up an ubuntu 16.4 VM
 - [ ] install pip
 
       curl https://bootstrap.pypa.io/get-pip.py | sudo python
+- [ ] install yaml dev
+     sudo apt-get install libyaml-dev libpython2.7-dev -y
+
 - [ ] install supervisor
 
       sudo apt-get install supervisor
