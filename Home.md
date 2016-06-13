@@ -42,3 +42,7 @@ CHECK do i need export APPLICATION_CONFIG_PATH=~/htmengine-traffic-tutorial/pyth
 
 All the steps works fine apart from the htmengine install
 it gives [[This Output]]
+
+13/6/16 i found this link useful https://github.com/numenta/nupic/pull/2718/files
+simply build capnproto from it's source code, i found a compiler error when i was building, but fixed it and the setup went on now failed in another step
+[[PyYaml failure]]
