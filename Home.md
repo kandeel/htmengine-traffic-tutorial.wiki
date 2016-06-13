@@ -45,4 +45,6 @@ it gives [[This Output]]
 
 13/6/16 i found this link useful https://github.com/numenta/nupic/pull/2718/files
 simply build capnproto from it's source code, i found a compiler error when i was building, but fixed it and the setup went on now failed in another step
-[[PyYaml failure]]
+[[PyYaml failure]] Fixed by adding this line
+'apt-get install libyaml-dev libpython2.7-dev
+
